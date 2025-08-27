@@ -1,0 +1,218 @@
+/* .full-width {
+    width: 100vw;   
+    margin: 0;
+} */
+html, body {
+  overflow-x: hidden;
+  margin:0;
+  padding: 0;
+}
+/*header*/
+.div {
+    width: 100vw;
+    margin-left: 0;
+    margin-right: 0;
+}
+.header-open {
+    margin: 0;                 
+    padding:15px 20px 5px;          
+    width: 100vw;        
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    background-color:cadetblue;
+    z-index: 2;
+    
+}
+.open {
+    font-size: 15px;
+    margin-top: 0;
+    justify-content:flex-start;
+    padding-right: 488px;
+
+
+}
+.about,
+.contact,
+.signin,
+.signup {
+    width: 100px;
+    font-size: 15px;
+    margin-left: 5px;
+    /* justify-content:flex-end; */
+    /* margin-top: 35px; */
+}
+.header-body {
+    justify-content:space-between;
+    margin-bottom: 30px;
+}
+.nen {
+    width: 100vw;
+    height: 820px;
+    background-image: url("https://afamilycdn.com/150157425591193600/2021/12/28/photo-1-16406995169931500391873-1640699817894-1640699818169607356746.jpg");
+    box-sizing:border-box;
+    padding: 0;
+    display: block;
+    
+}
+img.logo {    
+    margin-top: 46px;
+    margin-left: 15%;
+
+    /* padding-right: 2.5rem; */
+    position: relative;
+    top: 1.8125rem;
+    width: 100px;              
+    height: 100px;             
+    border: 2px solid black;  
+    border-radius: 50px;       
+    justify-content: center;   
+    align-items: center;    
+    
+}
+.shopping-icon {
+    font-size: 25px;
+    margin-left: 25px;
+    position:relative;
+    top: 5px;
+}
+.shopping-icon:hover {
+    opacity: 0.6;
+}
+.button {
+    width: 500px;
+    height: 30px;
+    margin-bottom: -7px;
+    margin-left: 5%;
+}
+
+.header-close {
+    margin: 0;                 /* bỏ margin thừa */
+    padding:15px 20px 15px;           /* nếu muốn có khoảng cách chữ với mép */
+    width: 100vw;              /* full toàn bộ chiều rộng màn hình */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    background-color:darkcyan;
+    position: relative;
+    left: -10px;
+}
+.home,
+.product,
+.pay,
+.shopping-cart,
+.order {
+    font-size: 19px;
+    margin-right: 20px;
+    margin-left: 10px;
+}
+
+/*Body*/
+.container.content {
+
+}
+.nen img {    
+    width: 100vw;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-right: 10px;
+    height: 420px;
+    background-repeat: no-repeat;
+  background-size: cover;   /* Ảnh căng hết màn hình */
+  background-position: center
+}
+.content-header p {
+    font-size: 25px;
+    font-style: Italic;
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+    
+}
+.content-section {
+    padding: 20px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+}
+.content-product img {
+    width: 200px;
+    border: 2px solid #ffa500;
+}
+.content-product p,
+.content-product h3 {
+    text-align: center;
+}
+.content-product h3 {
+    font-size: 16px;
+}
+.footer {
+    margin-top: 25px;
+    width: 100vw;
+    height: 300px;
+    background-color: rgb(233, 208, 44);
+    margin-left:-10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.footer-content  {
+    width: 30%;
+    height: 50px;
+    margin-left: 46px;
+    padding-top: 25px;
+}
+/*laptop*/
+@media only screen and (max-width: 991px) {}
+/*tablet*/
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    img.logo {
+        margin-left: 4%;
+    }
+    .open {
+        display: none;
+    }
+    .header-open {
+        padding: 18px 1px 15px;
+}
+    .nen {
+        background-repeat: no-repeat;
+        background-size: 100vw;
+        height: 486px;
+    }
+    .content-section {
+        margin-bottom: 20px;
+    }
+    .content-header p {
+        padding-top: 42px;
+    }
+    .content-product {
+        width: 100vw;
+    }
+    .content-product img {
+        width: 150px;
+        margin-left: 15px;
+    }
+    .content-product h3 {
+        font-size: 15px;
+        margin-right: 10px;
+    }
+    .content-product p {
+        text-align: center;
+    }
+    .footer {
+    margin-top: 35px;
+    
+}
+}
+/*mobile*/
+@media only screen and (max-width: 767px) {
+    .open {
+        display: none;
+    }
+}
